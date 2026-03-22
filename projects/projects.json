@@ -1,0 +1,34 @@
+[
+  {
+    "name": " Adaptive Shopping Cart System",
+    "desc": "Developed a web-based system to manage shopping carts, product listings, and customer orders efficiently.",
+    "image": "/assets/images/projects/cart.png",
+    "links": {
+      "code": "https://github.com/anshulchaudhary308/dynamic-shopping-cart"
+    }
+  },
+  {
+    "name": "Movie Recommending Chatbot",
+    "desc": "Created a chatbot that provides personalized movie recommendations based on user preferences and viewing history.",
+    "image": "/assets/images/projects/movies.png",
+    "links": {
+      "code": "https://github.com/anshulchaudhary308/movieRecommendingChatbot"
+    }
+  },
+  {
+    "name": "Health Data analysis Dashboard",
+    "desc": "Designed an interactive dashboard to visualize and analyze health data, enabling users to track their fitness and wellness metrics effectively.",
+    "image": "/assets/images/projects/health.png",
+    "links": {
+      "code": "https://github.com/anshulchaudhary308/Excel-Dashboard"
+    }
+  },
+  {
+    "name": "Laptop Price Prediction",
+    "desc": "Developed a machine learning model to predict laptop prices based on various features and specifications.",
+    "image": "/assets/images/projects/laptop.png",
+    "links": {
+      "code": "https://github.com/anshulchaudhary308/laptop-price-prediction-using-ML"
+    }
+  }
+]
